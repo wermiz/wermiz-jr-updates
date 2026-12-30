@@ -1,2 +1,2 @@
-149957379628fa6e6b5630d6731cd8da532717bc83c47cb7e72acc6e84f732bff3fd5af0074fb41e32b41689806726745e2fc1a69c64b9a8dba3497907856b9e
-{"channel": "all", "build": 7, "version": "1.3.1", "size": 9402368, "sha256": "c713658955ec9a13fc2059f00a5ccb1c154bee4fc877a00b308caf9fb4926d4a", "file": "wermiz-jr-7.exe", "notes": "9 языков, коды и скриншоты на острове, громкость программ"}
+c35f7e76f8c4c0e025b986fdd8cb1b13456d66ce896fab78132d4d514613b2db229e71cf501fbb15059300796377d7a41e2d4be258e6f78e4483a71045d5a846
+{"channel": "all", "build": 9, "version": "1.3.2", "size": 9408512, "sha256": "c8a2839f3a22f213802f40e4a45e11b1cfa62b27ce848edf35ce309888baa5ad", "file": "wermiz-jr-9.exe", "notes": "Остров говорит, когда проверка на вирусы началась и чем закончилась, плюс мелкие исправления"}
