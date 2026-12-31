@@ -1,2 +1,2 @@
-b1dfe875aaebf7cdc57a47d48b677ce67b7a66cc22ddf6395a934c22ba027a624b57ed3dda6e0fc77317f83df4e5fa2455018a97aae2cc631116c7c5f20a2e27
-{"channel": "all", "build": 10, "version": "1.3.3", "size": 9408512, "sha256": "dd0db407fddc19df8b5863266be8da3bf5c10369e60616a3bbd10fa58f9e0f92", "file": "wermiz-jr-10.exe", "notes": "Кнопка «Купить ключ» открывает бота @wermizjrbot: ключ приходит сразу после оплаты"}
+03e9bcccba3b6deee4b5db92465bdd7c2f38d6a556db16bb7535d5c348747d6a19fa6768e70667df5811aa2f208be2fb35aeefdd77ed0ff3b3b254c4137ebea4
+{"channel": "all", "build": 11, "version": "1.3.4", "size": 9430528, "sha256": "5df521a4097de707797e4bae834a468e46d3a8a137a317c07777f45ca47fe3d4", "file": "wermiz-jr-11.exe", "notes": "Распознавание голоса занимает в 6 раз меньше памяти и выгружается через 20 секунд после команды. Перевод видео тоже экономнее"}
