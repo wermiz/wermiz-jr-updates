@@ -1,2 +1,2 @@
-c35f7e76f8c4c0e025b986fdd8cb1b13456d66ce896fab78132d4d514613b2db229e71cf501fbb15059300796377d7a41e2d4be258e6f78e4483a71045d5a846
-{"channel": "all", "build": 9, "version": "1.3.2", "size": 9408512, "sha256": "c8a2839f3a22f213802f40e4a45e11b1cfa62b27ce848edf35ce309888baa5ad", "file": "wermiz-jr-9.exe", "notes": "Остров говорит, когда проверка на вирусы началась и чем закончилась, плюс мелкие исправления"}
+b1dfe875aaebf7cdc57a47d48b677ce67b7a66cc22ddf6395a934c22ba027a624b57ed3dda6e0fc77317f83df4e5fa2455018a97aae2cc631116c7c5f20a2e27
+{"channel": "all", "build": 10, "version": "1.3.3", "size": 9408512, "sha256": "dd0db407fddc19df8b5863266be8da3bf5c10369e60616a3bbd10fa58f9e0f92", "file": "wermiz-jr-10.exe", "notes": "Кнопка «Купить ключ» открывает бота @wermizjrbot: ключ приходит сразу после оплаты"}
